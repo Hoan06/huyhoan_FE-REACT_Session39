@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Quần đùi",
+      "price": 200000,
+      "description": "Mô tả",
+      "imageUrl": "https://bizweb.dktcdn.net/100/415/697/products/img-7298-1.jpg?v=1723015511000"
+    },
+    {
+      "id": 3,
+      "name": "Quần đùi",
+      "price": 200000,
+      "description": "Mô tả",
+      "imageUrl": "https://bizweb.dktcdn.net/100/415/697/products/img-7298-1.jpg?v=1723015511000"
+    },
+    {
+      "id": 4,
+      "name": "Quần đùi",
+      "price": 200000,
+      "description": "Mô tả",
+      "imageUrl": "https://bizweb.dktcdn.net/100/415/697/products/img-7298-1.jpg?v=1723015511000"
+    }
+  ]
+}
